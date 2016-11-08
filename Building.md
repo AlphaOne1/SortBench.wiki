@@ -11,6 +11,7 @@ The sortbench uses CMake as its build system. CMake is available for a wide vari
 ### Setup Build Environment
 
 For Linux you need cmake, make and a working compiler. After this is complete, the build can be done with these easy steps:
+
 1. `$ tar -xjf sortbench-1.2.0_src.tar.bz2` 
 2. `$ cd sortbench/` 
 3. `$ mkdir build` 
@@ -38,6 +39,7 @@ For new algorithms it is strongly encouraged to set also the following flags:
 ### Setup Visual Studio Project
 
 For Windows currently only Visual Studio 2012 is tested, but the following steps should also apply to older versions. It should also work in cygwin, but this is so far untested. You need, of course, CMake and Visual Studio.
+
 1. unpack the archive with an unpacker of your choice, WinRAR will do 
 1. start CMake GUI 
 1. for the project directory you choose the extracted directory 
